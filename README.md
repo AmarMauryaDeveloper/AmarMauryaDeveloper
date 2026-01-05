@@ -81,4 +81,29 @@
 ---
 
 ⭐ **If you like my work, consider starring my repositories!**
+
 # AmarMauryaDeveloper
+
+---
+
+## 3D UI demo (added)
+
+A small demo was added to showcase improved UI and interactive 3D icons using Three.js.
+
+Files added:
+
+- `index.html` — demo UI scaffold
+- `styles.css` — layout & visual styles
+- `js/main.js` — Three.js scene with 3D icons
+
+Quick start:
+
+Open `index.html` directly or run a local server from the project root:
+
+```bash
+python3 -m http.server 8000
+```
+
+Then open http://localhost:8000 in your browser.
+
+For production, consider bundling Three.js via your build tool and replacing CDN imports.

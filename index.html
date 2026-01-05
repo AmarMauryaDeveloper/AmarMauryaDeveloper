@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>3D Icons UI — Demo</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container">
+        <h1 class="brand">3D UI Demo</h1>
+        <p class="tag">Improved UI with interactive 3D icons (Three.js)</p>
+      </div>
+    </header>
+
+    <main class="container main-grid">
+      <section class="hero card">
+        <div class="hero-content">
+          <h2>Engaging 3D Icons</h2>
+          <p>Lightweight interactive 3D icon set for modern UIs — responsive, accessible, and performant.</p>
+          <div class="controls">
+            <label>Auto rotate <input id="autorotate" type="checkbox" checked></label>
+          </div>
+        </div>
+        <div class="visual">
+          <canvas id="three-canvas"></canvas>
+        </div>
+      </section>
+
+      <section class="features">
+        <div class="feature card">
+          <h3>Performance</h3>
+          <p>Small bundle using CDN modules and optimized materials.</p>
+        </div>
+        <div class="feature card">
+          <h3>Style</h3>
+          <p>Modern glass cards, responsive layout and smooth animations.</p>
+        </div>
+        <div class="feature card">
+          <h3>Integration</h3>
+          <p>Embed the canvas in headers, buttons or product pages.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">Built with Three.js — open <code>index.html</code> to view.</div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
