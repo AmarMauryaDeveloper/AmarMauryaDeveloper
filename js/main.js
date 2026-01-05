@@ -24,7 +24,7 @@ scene.add(dir);
 const env = new THREE.Color(0x071425);
 scene.background = null;
 
-// Create three 'icon' meshes with distinct shapes and materials
+
 const geo1 = new THREE.BoxGeometry(1,1,1);
 const geo2 = new THREE.SphereGeometry(0.6, 32, 32);
 const geo3 = new THREE.TorusKnotGeometry(0.5, 0.15, 120, 20);
