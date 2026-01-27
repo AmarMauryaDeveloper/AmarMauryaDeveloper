@@ -1,104 +1,84 @@
-<h1 align="center">Hi 👋, I'm Amar Maurya</h1>
-<h3 align="center">MERN Stack Developer | React & Next.js Specialist | Software Engineer</h3>
+<div align="center">
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" height="250" />
+</div>
 
-<p align="center">
-  <a href="https://github.com/AmarMauryaDeveloper">
-    <img src="https://komarev.com/ghpvc/?username=AmarMauryaDeveloper&label=Profile%20views&color=0e75b6&style=flat" alt="profile views" />
-  </a>
-</p>
+<div align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=4000&pause=1000&color=339933&center=true&vCenter=true&width=435&lines=Hi+There!+👋;I'm+Amar+Maurya;MERN+Stack+Developer;Creative+Coder" alt="Typing SVG" />
+</div>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/amar-maurya1234">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://github.com/AmarMauryaDeveloper">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:your-email@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<div align="center">
+  
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/amar-maurya1234) 
+  [![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?logo=github&logoColor=white)](https://github.com/AmarMauryaDeveloper)
+  [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com)
+  
+</div>
 
----
+<br />
 
-## 🚀 About Me
+## �‍💻 About Me
 
-- 👨‍💻 Software Developer at **Difmo Technologies**
-- 🎓 Diploma in **Computer Software Engineering**
-- ⚛️ Expert in **React.js, Next.js, Node.js**
-- 🔥 Building scalable **MERN Stack & Firebase Applications**
-- 📊 Skilled in **Data Analysis & Visualization**
-- 🎯 Focused on **Performance, UI/UX, and Modern Web Standards**
+- � I’m currently working on **MERN Stack Projects**
+- 👯 I’m looking to collaborate on **Open Source Projects**
+- 🤝 I’m looking for help with **Machine Learning**
+- 🌱 I’m currently learning **Next.js & Cloud Computing**
+- � Ask me about **React, Node.js, JavaScript**
+- ⚡ Fun fact **I love coding late at night! 🌙**
 
----
+<br />
 
 ## 🛠️ Tech Stack
 
 <div align="center">
-
-### 💻 Frontend
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-### 🧠 Backend
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-### 🗄️ Database & Cloud
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=react,nextjs,redux,html,css,js,ts,tailwind,bootstrap,nodejs,express,mongodb,firebase,mysql,postman,git,github,vscode,python,vercel,netlify" />
+  </a>
 </div>
 
----
+<br />
 
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AmarMauryaDeveloper&show_icons=true&theme=tokyonight&hide_border=true&bg_color=00000000" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmarMauryaDeveloper&layout=compact&theme=tokyonight&hide_border=true&bg_color=00000000" height="160"/>
+  <img src="https://github-readme-stats.vercel.app/api?username=AmarMauryaDeveloper&show_icons=true&theme=radical&hide_border=true&bg_color=00000000" height="150" alt="stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AmarMauryaDeveloper&layout=compact&theme=radical&hide_border=true&bg_color=00000000" height="150" alt="languages" />
 </div>
 
 <div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmarMauryaDeveloper&theme=tokyonight&hide_border=true&background=00000000"/>
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AmarMauryaDeveloper&theme=radical&hide_border=true&background=00000000" alt="streak" />
 </div>
 
----
+<br />
 
-## 🧩 Featured Projects
+## 🐍 Contribution Graph
 
-| Project | Description | Tech Stack |
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AmarMauryaDeveloper&theme=react-dark" alt="Contribution Graph" width="100%" />
+</div>
+
+<br />
+
+## 🏢 Work Experience
+
+| Company | Role | Duration |
 | :--- | :--- | :--- |
-| **Education Platform** | Comprehensive learning management system. | React, Firebase |
-| **College Info Portal** | Centralized hub for college information. | Next.js, Node.js |
-| **Internship System** | Managing internship applications and status. | MERN Stack |
-| **OTP Auth System** | Secure authentication module. | Node.js, Twilio |
+| **Difmo Technologies** | Software Developer | Present |
 
-👉 [Check my repositories for more](https://github.com/AmarMauryaDeveloper?tab=repositories) 🚀
+<br />
 
----
-
-## 3D UI Demo
-
-A small demo to showcase improved UI and interactive 3D icons using Three.js.
-
-- **Files:** `index.html`, `styles.css`, `js/main.js`
-- **Run:** `python3 -m http.server 8000`
-
----
+## 🤝 Connect
 
 <div align="center">
-  <h3>Connect With Me</h3>
   <a href="https://www.linkedin.com/in/amar-maurya1234">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+    <img src="https://img.shields.io/badge/Connect-LinkedIn-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
+  </a>
+  <a href="mailto:your-email@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Me-red?style=for-the-badge&logo=gmail" alt="Email" />
   </a>
 </div>
 
-<p align="center">⭐ <i>If you find my work interesting, don't forget to star the repository!</i> ⭐</p>
+<br />
+
+<div align="center">
+  <i>Let's build something amazing together!</i>
+</div>
