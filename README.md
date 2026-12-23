@@ -47,18 +47,18 @@
 
 ## ⭐ Featured Work
 
-- [amarportfolio](https://github.com/AmarMauryaDeveloper/amarportfolio) — JavaScript
-- [prakshpharmacy](https://github.com/AmarMauryaDeveloper/prakshpharmacy) — JavaScript
-- [React-AM](https://github.com/AmarMauryaDeveloper/React-AM) — JavaScript
-- [whatsapp-lead-frontend-009](https://github.com/AmarMauryaDeveloper/whatsapp-lead-frontend-009) — TypeScript
-- [shiksha](https://github.com/AmarMauryaDeveloper/shiksha) — TypeScript
-- [photostudio](https://github.com/AmarMauryaDeveloper/photostudio) — JavaScript
+- [amarportfolio](https://github.com/AmarMauryaDev/amarportfolio) — JavaScript
+- [prakshpharmacy](https://github.com/AmarMauryaDev/prakshpharmacy) — JavaScript
+- [React-AM](https://github.com/AmarMauryaDev/React-AM) — JavaScript
+- [whatsapp-lead-frontend-009](https://github.com/AmarMauryaDev/whatsapp-lead-frontend-009) — TypeScript
+- [shiksha](https://github.com/AmarMauryaDev/shiksha) — TypeScript
+- [photostudio](https://github.com/AmarMauryaDev/photostudio) — JavaScript
 
 <div align="center">
 
 ## 📈 GitHub Stats
 
-![Amar Maurya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AmarMauryaDeveloper&show_icons=true&theme=tokyonight)
+![Amar Maurya's GitHub stats](https://github-readme-stats.vercel.app/api?username=AmarMauryaDev&show_icons=true&theme=tokyonight)
 
 </div>
 
